@@ -1,0 +1,1 @@
+hello my community .i hope you're doing well ,this repo is a practice of sections ( html and git ) that i have learned at the odin plateform .
